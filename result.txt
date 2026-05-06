@@ -1,0 +1,6 @@
+Media
+Downloaded Program Files
+Fonts
+Installer
+BitLockerDiscoveryVolumeContents
+bootstat.dat
